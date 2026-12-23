@@ -11,12 +11,12 @@
 - **Multi-Modal Data:** Contains RGB videos, depth maps, and landmark annotations.
 - **Realistic Scenarios:** Captured in different lighting conditions and perspectives.
 
+<!--
 ## Dataset Access
 This dataset has three forms. 1) Deep Features-Based 2) Depth-Maps 3) RGB Labeled Videos
 For 1) Deep Feautres-Based Version, install "face-gest-library" using "pip" as shown in the following sections. 
 Also watch video tutroials given at the end, in case of difficulty.
 
-<!--
 For 2) Depth-Maps 3) RGB Labeled Videos
 A request can be made to the authors, please fill out the following form:
 [Request FaceGest Dataset](https://docs.google.com/forms/d/e/1FAIpQLSeDBls0krHS7FgcEm26bjX_ySwQJ-PCYToYpO9tvMdz5ZBsRg/viewform?usp=dialog)
